@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Soluciones tecnológicas a medida, desarrollo web, ciberseguridad y análisis de datos para tu empresa.">
+  <title>Consultora Digital - Soluciones Tecnológicas</title>
+  
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+  
+  <style>
+    
+    :root {
+      --primary-color: #263238; 
+      --accent-color: #00acc1; 
+      --bg-color: #f5f7fa;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Roboto', -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      background: var(--bg-color);
+      color: var(--primary-color);
+      display: flex;
+      min-height: 100vh;
+      flex-direction: column;
+    }
+
+    main {
+      flex: 1 0 auto;
+    }
+
+   
+    nav {
+      background-color: rgba(38, 50, 56, 0.95); 
+      backdrop-filter: blur(10px);
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    .brand-logo {
+      font-weight: 700;
+      font-size: 1.5rem !important;
+    }
+
+   
+    .hero {
+      background: linear-gradient(135deg, rgba(38,50,56,0.9) 0%, rgba(55,71,79,0.7) 100%), 
+                  url('https://picsum.photos/1920/1080?blur=2') center/cover no-repeat;
+      padding: 140px 0 100px 0;
+      color: #fff;
+      position: relative;
+      border-bottom-left-radius: 50px;
+      border-bottom-right-radius: 50px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    }
+
+    .hero h2 {
+      font-weight: 800;
+      margin-bottom: 1.5rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: 3rem;
+    }
+
+    .hero p {
+      font-size: 1.4rem;
+      font-weight: 300;
+      max-width: 700px;
+      margin: 0 auto 40px auto;
+      opacity: 0.9;
+    }
+
+   
+    .btn-large {
+      border-radius: 50px;
+      font-weight: 600;
+      text-transform: none;
+      padding: 0 40px;
+      background-color: var(--accent-color) !important;
+      transition: all 0.3s ease;
+    }
+
+    .btn-large:hover {
+      background-color: #00838f !important; 
+      transform: translateY(-2px);
+      box-shadow: 0 5px 15px rgba(0,172,193,0.4);
+    }
+
+ 
+    .card {
+      border-radius: 16px;
+      border: none;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      height: 100%;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+    }
+
+    .card .icon-container {
+      background: #e0f7fa;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 15px;
+    }
+
+    .card .material-icons {
+      color: var(--accent-color);
+      font-size: 30px;
+    }
+
+    .card-title {
+      font-weight: 700 !important;
+      font-size: 1.3rem !important;
+    }
+
+
+    section.section {
+      padding: 60px 0;
+    }
+
+    .section-header {
+      margin-bottom: 50px;
+    }
+
+    .section-header h2 {
+      font-weight: 700;
+      color: var(--primary-color);
+      position: relative;
+      display: inline-block;
+    }
+
+    .section-header h2::after {
+      content: '';
+      display: block;
+      width: 60px;
+      height: 4px;
+      background: var(--accent-color);
+      margin: 10px auto 0;
+      border-radius: 2px;
+    }
+
+    .input-field input:focus, .input-field textarea:focus {
+      border-bottom: 2px solid var(--accent-color) !important;
+      box-shadow: 0 1px 0 0 var(--accent-color) !important;
+    }
+    
+    .input-field input:focus + label, .input-field textarea:focus + label {
+      color: var(--accent-color) !important;
+    }
+
+    .page-footer {
+      background-color: var(--primary-color);
+      padding-top: 40px;
+    }
+
+
+    @media (max-width: 600px) {
+      .hero h2 { font-size: 2rem; }
+      .hero { padding: 100px 0 60px 0; border-radius: 0 0 30px 30px; }
+      .hero p { padding: 0 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav role="navigation">
+    <div class="nav-wrapper container">
+      <a href="#" class="brand-logo">Consultora Digital</a>
+      <a href="#" data-target="mobile-demo" class="sidenav-trigger"><i class="material-icons">menu</i></a>
+      
+      <ul class="right hide-on-med-and-down">
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#contacto" class="btn waves-effect waves-light cyan darken-1 rounded-btn">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <ul class="sidenav" id="mobile-demo">
+    <li><div class="user-view">
+      <div class="background blue-grey darken-4"></div>
+      <a href="#user"><span class="white-text name">Menú</span></a>
+      <a href="#user"><span class="white-text email">Bienvenido</span></a>
+    </div></li>
+    <li><a href="#servicios"><i class="material-icons">build</i>Servicios</a></li>
+    <li><a href="#nosotros"><i class="material-icons">people</i>Nosotros</a></li>
+    <li><a href="#contacto"><i class="material-icons">mail</i>Contacto</a></li>
+  </ul>
+
+  <main>
+    <header class="hero center-align">
+      <div class="container">
+        <h2>Transformación Digital</h2>
+        <p>Impulsamos el futuro de tu empresa con estrategias de datos, desarrollo web de alto nivel y ciberseguridad avanzada.</p>
+        <a class="btn-large waves-effect waves-light shadow-effect" href="#servicios">Explorar Servicios</a>
+      </div>
+    </header>
+
+    <section class="container section" id="servicios">
+      <div class="center-align section-header">
+        <h2>Nuestros Servicios</h2>
+      </div>
+      <div class="row">
+        <div class="col s12 m4">
+          <div class="card">
+            <div class="card-content center-align">
+              <div class="icon-container center-block" style="margin: 0 auto 15px;">
+                <i class="material-icons">insights</i>
+              </div>
+              <span class="card-title">Business Intelligence</span>
+              <p>Convertimos datos complejos en dashboards intuitivos para decisiones estratégicas basadas en hechos reales.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col s12 m4">
+          <div class="card">
+            <div class="card-content center-align">
+              <div class="icon-container center-block" style="margin: 0 auto 15px;">
+                <i class="material-icons">code</i>
+              </div>
+              <span class="card-title">Desarrollo Full Stack</span>
+              <p>Creamos aplicaciones web escalables y progresivas (PWA) utilizando las últimas tecnologías del mercado.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col s12 m4">
+          <div class="card">
+            <div class="card-content center-align">
+              <div class="icon-container center-block" style="margin: 0 auto 15px;">
+                <i class="material-icons">verified_user</i>
+              </div>
+              <span class="card-title">Ciberseguridad</span>
+              <p>Auditorías de seguridad y protección de infraestructura para blindar tus activos digitales contra amenazas.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section grey lighten-5" id="nosotros">
+      <div class="container">
+        <div class="row valign-wrapper">
+          <div class="col s12 m8 offset-m2 center-align">
+            <div class="section-header">
+              <h2>¿Quiénes Somos?</h2>
+            </div>
+            <p class="flow-text grey-text text-darken-2">
+              Más que proveedores, somos socios estratégicos. Con más de una década de experiencia, nuestro equipo multidisciplinario combina la ingeniería técnica con la visión de negocios para entregar resultados tangibles.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container section" id="contacto">
+      <div class="center-align section-header">
+        <h2>Hablemos de tu Proyecto</h2>
+      </div>
+      <div class="row">
+        <div class="col s12 m8 offset-m2">
+          <div class="card-panel z-depth-2" style="border-radius: 20px; padding: 40px;">
+            <form autocomplete="off">
+              <div class="row">
+                <div class="input-field col s12 m6">
+                  <i class="material-icons prefix">account_circle</i>
+                  <input id="nombre" type="text" class="validate" required>
+                  <label for="nombre">Nombre Completo</label>
+                </div>
+                <div class="input-field col s12 m6">
+                  <i class="material-icons prefix">email</i>
+                  <input id="email" type="email" class="validate" required>
+                  <label for="email">Correo Corporativo</label>
+                </div>
+                <div class="input-field col s12">
+                  <i class="material-icons prefix">mode_edit</i>
+                  <textarea id="mensaje" class="materialize-textarea" required></textarea>
+                  <label for="mensaje">¿Cómo podemos ayudarte?</label>
+                </div>
+                <div class="col s12 center-align" style="margin-top: 20px;">
+                  <button type="submit" class="btn-large waves-effect waves-light">
+                    Enviar Mensaje <i class="material-icons right">send</i>
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <div class="container">
+      <div class="row">
+        <div class="col l6 s12">
+          <h5 class="white-text">Consultora Digital</h5>
+          <p class="grey-text text-lighten-4">Innovación tecnológica al servicio de tu crecimiento empresarial.</p>
+        </div>
+        <div class="col l4 offset-l2 s12">
+          <h5 class="white-text">Navegación</h5>
+          <ul>
+            <li><a class="grey-text text-lighten-3" href="#servicios">Servicios</a></li>
+            <li><a class="grey-text text-lighten-3" href="#nosotros">La Empresa</a></li>
+            <li><a class="grey-text text-lighten-3" href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-copyright darken-1">
+      <div class="container center-align">
+        © 2025 Consultora Digital. Todos los derechos reservados.
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+  <script>
+
+    document.addEventListener('DOMContentLoaded', function() {
+
+      var elemsSidenav = document.querySelectorAll('.sidenav');
+      var instancesSidenav = M.Sidenav.init(elemsSidenav);
+
+      M.updateTextFields();
+    });
+  </script>
+</body>
+</html>

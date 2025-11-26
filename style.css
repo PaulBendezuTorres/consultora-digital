@@ -1,0 +1,39 @@
+/* Configuración global y Tipografía */
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #F5F5F5; /* Fondo gris claro solicitado */
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+}
+
+main {
+  flex: 1 0 auto;
+}
+
+/* Colores de identidad (Pág. 22 del PDF) */
+.bg-primary {
+  background-color: #2196F3 !important; /* Azul Primario */
+}
+
+.bg-secondary {
+  background-color: #F44336 !important; /* Rojo Secundario para FAB */
+}
+
+/* Títulos y textos */
+h1, h2, h3, h4 {
+  color: #2196F3;
+}
+
+.main-title {
+  font-size: 2.5rem;
+  margin-top: 30px;
+  margin-bottom: 20px;
+  font-weight: 300;
+}
+
+/* Ajuste adicional para enlaces en cards */
+.card-action a {
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}

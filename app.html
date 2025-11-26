@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IdeaBox - Gestión de Ideas</title>
+  
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav class="bg-primary">
+      <div class="nav-wrapper container">
+        <a href="#!" class="brand-logo"><i class="material-icons">lightbulb_outline</i>IdeaBox</a>
+        <ul class="right hide-on-med-and-down">
+          <li><a href="#"><i class="material-icons">refresh</i></a></li>
+          <li><a href="#"><i class="material-icons">more_vert</i></a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <div class="container">
+      
+      <h1 class="center-align main-title">Ideas del Equipo</h1>
+
+      <div class="row">
+        <div class="col s12 m8 offset-m2">
+          <div class="card hoverable">
+            <div class="card-content">
+              <span class="card-title grey-text text-darken-4">Nueva Idea</span>
+              <form id="ideaForm">
+                <div class="input-field">
+                  <i class="material-icons prefix">account_circle</i>
+                  <input id="nombre" type="text" class="validate">
+                  <label for="nombre">Nombre</label>
+                </div>
+
+                <div class="input-field">
+                  <i class="material-icons prefix">mode_edit</i>
+                  <textarea id="idea" class="materialize-textarea"></textarea>
+                  <label for="idea">Tu Idea</label>
+                </div>
+                
+                <div class="right-align">
+                  <button class="btn waves-effect waves-light bg-primary" type="submit">
+                    Enviar <i class="material-icons right">send</i>
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="divider"></div>
+
+      <h4 class="grey-text text-darken-2">Ideas Recientes</h4>
+      
+      <div class="row">
+        <div class="col s12 m6">
+          <div class="card white">
+            <div class="card-content">
+              <span class="card-title activator grey-text text-darken-4">
+                <i class="material-icons left blue-text">face</i>Juan
+              </span>
+              <p>Hacer una app para gestión de reuniones.</p>
+            </div>
+            <div class="card-action">
+              <a href="#" class="blue-text">Votar</a>
+              <a href="#" class="blue-text">Comentar</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col s12 m6">
+          <div class="card white">
+            <div class="card-content">
+              <span class="card-title activator grey-text text-darken-4">
+                <i class="material-icons left purple-text">face_3</i>Lucía
+              </span>
+              <p>Integrar IA en el chatbot del sitio.</p>
+            </div>
+            <div class="card-action">
+              <a href="#" class="blue-text">Votar</a>
+              <a href="#" class="blue-text">Comentar</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <div class="fixed-action-btn">
+    <a id="fabBtn" class="btn-floating btn-large bg-secondary waves-effect waves-light">
+      <i class="material-icons">add</i>
+    </a>
+  </div>
+
+  <footer class="page-footer grey lighten-2">
+    <div class="footer-copyright center-align grey-text text-darken-1">
+      © 2025 IdeaBox - Uso interno
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
